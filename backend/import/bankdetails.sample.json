@@ -1,0 +1,14 @@
+[
+  {
+    "_id": { "$oid": "64f000000000000000000201" },
+    "employee": { "$oid": "64f000000000000000000102" },
+    "companyId": { "$oid": "64f000000000000000000001" },
+    "accountHolderName": "Employee One",
+    "accountNumber": "100000000002",
+    "ifscCode": "HDFC0001002",
+    "bankName": "HDFC Bank",
+    "upiId": "employee1@okbank",
+    "createdAt": { "$date": "2026-03-16T00:00:00.000Z" },
+    "updatedAt": { "$date": "2026-03-16T00:00:00.000Z" }
+  }
+]

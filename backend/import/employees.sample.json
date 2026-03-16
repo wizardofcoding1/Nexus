@@ -1,0 +1,71 @@
+[
+  {
+    "_id": { "$oid": "64f000000000000000000101" },
+    "compnayId": { "$oid": "64f000000000000000000001" },
+    "employeeId": "EMP001",
+    "name": "Admin User",
+    "email": "admin@nexushr.com",
+    "phone": "9000000001",
+    "role": "Admin",
+    "teamLeader": false,
+    "shift": "Morning",
+    "shiftType": "Fixed",
+    "employmentStatus": "Active",
+    "isActivated": false,
+    "isActive": true,
+    "loginAttempts": 0,
+    "maxActiveProjects": 2,
+    "salary": {
+      "basic": 0,
+      "hra": 0,
+      "allowances": 0,
+      "overtimeRate": 0,
+      "paidLeaveDeduction": 0,
+      "halfDayDeduction": 0,
+      "travelAllowance": 300,
+      "deductions": {
+        "pf": 0,
+        "tax": 0
+      }
+    },
+    "createdAt": { "$date": "2026-03-16T00:00:00.000Z" },
+    "updatedAt": { "$date": "2026-03-16T00:00:00.000Z" }
+  },
+  {
+    "_id": { "$oid": "64f000000000000000000102" },
+    "compnayId": { "$oid": "64f000000000000000000001" },
+    "employeeId": "EMP002",
+    "name": "Employee One",
+    "email": "employee1@nexushr.com",
+    "phone": "9000000002",
+    "role": "Employee",
+    "teamLeader": false,
+    "department": "Engineering",
+    "position": "Backend Developer",
+    "shift": "Morning",
+    "shiftType": "Fixed",
+    "dateOfJoining": { "$date": "2026-03-16T00:00:00.000Z" },
+    "employmentStatus": "Active",
+    "isActivated": false,
+    "isActive": true,
+    "loginAttempts": 0,
+    "maxActiveProjects": 2,
+    "aadharNumber": "111122223333",
+    "panNumber": "ABCDE1234F",
+    "salary": {
+      "basic": 25000,
+      "hra": 10000,
+      "allowances": 5000,
+      "overtimeRate": 200,
+      "paidLeaveDeduction": 1000,
+      "halfDayDeduction": 500,
+      "travelAllowance": 300,
+      "deductions": {
+        "pf": 1800,
+        "tax": 1200
+      }
+    },
+    "createdAt": { "$date": "2026-03-16T00:00:00.000Z" },
+    "updatedAt": { "$date": "2026-03-16T00:00:00.000Z" }
+  }
+]

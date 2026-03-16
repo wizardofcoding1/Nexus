@@ -1,0 +1,2 @@
+_id,name,slug,domain,adminEmail,contactEmail,isActive,createdAt,updatedAt
+67f92f7e7c1a5b8f9a0d1001,Nexus HR Demo,nexus-hr-demo,nexusdemo.com,admin@nexusdemo.com,admin@nexusdemo.com,true,2026-03-15T09:00:00.000Z,2026-03-15T09:00:00.000Z

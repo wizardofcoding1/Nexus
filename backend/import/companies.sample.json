@@ -1,0 +1,13 @@
+[
+  {
+    "_id": { "$oid": "64f000000000000000000001" },
+    "name": "Nexus HR",
+    "slug": "nexus-hr",
+    "domain": "nexushr.com",
+    "adminEmail": "admin@nexushr.com",
+    "contactEmail": "contact@nexushr.com",
+    "isActive": true,
+    "createdAt": { "$date": "2026-03-16T00:00:00.000Z" },
+    "updatedAt": { "$date": "2026-03-16T00:00:00.000Z" }
+  }
+]
